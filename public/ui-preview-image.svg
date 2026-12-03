@@ -1,0 +1,50 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="960"
+  height="600"
+  viewBox="0 0 960 600"
+  fill="none"
+>
+  <defs>
+    <linearGradient
+      id="sky"
+      x1="480"
+      y1="0"
+      x2="480"
+      y2="600"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#DCEBFA" />
+      <stop offset="1" stop-color="#F7E8D7" />
+    </linearGradient>
+    <linearGradient
+      id="hill"
+      x1="480"
+      y1="250"
+      x2="480"
+      y2="600"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#8AA9A2" />
+      <stop offset="1" stop-color="#496F72" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" rx="32" fill="url(#sky)" />
+  <circle cx="726" cy="164" r="66" fill="#F7C873" />
+  <path
+    d="m0 398 202-176 170 143 191-205 397 270v170H0V398Z"
+    fill="#A4BAC0"
+  />
+  <path
+    d="m0 444 236-138 178 141 210-174 336 162v165H0V444Z"
+    fill="url(#hill)"
+  />
+  <path
+    d="M0 510c134-42 252-30 363 8 114 39 221 44 327 1 88-35 177-39 270-6v87H0v-90Z"
+    fill="#315F61"
+  />
+  <path
+    d="M345 600c24-99 82-153 135-153s111 54 135 153H345Z"
+    fill="#F3E5CB"
+  />
+</svg>

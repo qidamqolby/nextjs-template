@@ -1,0 +1,1 @@
+export { TabsDefault } from "./Default";
